@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I’m Xiaojian · 小简的软件铺
 
-<!--
-**ScalarCore/ScalarCore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Windows tools at [NerionX](https://nerionx.com/en/). Most start with a small annoyance, like switching windows five times to check one number.
 
-Here are some ideas to get you started:
+我是小简，做一些自己也会用的 Windows 小工具。下面的演示都来自实际操作，点中文名可以直接看中文步骤。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### One screenshot, four shortcuts
+
+[**QingKuang · 轻框截图**](https://github.com/ScalarCore/QingKuang) is my free, MIT-licensed screen capture tool for Windows x64, written in Rust.
+
+Press `Ctrl + Shift + A` and select a region. Press **T** to pin it beside your notes, **O** to read text locally, **L** to capture a scrolling page, or **V** to record the area. Enhanced OCR needs a separate model. Translation sends text to the provider you choose.
+
+<a href="https://nerionx.com/en/guides/qingkuang/"><img src="https://raw.githubusercontent.com/ScalarCore/QingKuang/main/docs/demo-en.webp" width="620" alt="Watch QingKuang capture a screen region in Windows"></a>
+
+[Watch the 64-second demo](https://nerionx.com/en/guides/qingkuang/) · [中文操作演示](https://nerionx.com/guides/qingkuang/) · [Downloads and checksums](https://github.com/ScalarCore/QingKuang/releases/latest)
+
+### More Windows tools · 其他工具实录
+
+| What do you need to do? | English guide | 中文演示 |
+| --- | --- | --- |
+| Transfer a folder between PCs on a trusted LAN | [QingFerry](https://nerionx.com/en/guides/qingchuanzhou/) | [轻传舟](https://nerionx.com/guides/qingchuanzhou/) |
+| Pause screen tint while editing photos | [QingPing](https://nerionx.com/en/guides/qingping/) | [轻屏护眼](https://nerionx.com/guides/qingping/) |
+| Find Windows apps by Pinyin in the Start menu | [QingShi Start Menu](https://nerionx.com/en/guides/qingshi/) | [轻始开始菜单](https://nerionx.com/guides/qingshi/) |
+| Find a file or calculate a sum with Alt+Q | [QingKey](https://nerionx.com/en/guides/qingqijian/) | [轻启键](https://nerionx.com/guides/qingqijian/) |
+| Preview Markdown and export a Word document | [QingDraft](https://nerionx.com/en/guides/qingxiejian/) | [轻写笺](https://nerionx.com/guides/qingxiejian/) |
+| Review cache files after uninstalling an app | [QingUninstall](https://nerionx.com/en/guides/qingxie/) | [轻卸](https://nerionx.com/guides/qingxie/) |
+| Merge PDFs or export text to Word | [Zhijian PDF](https://nerionx.com/en/guides/zhijian/) | [纸简 PDF](https://nerionx.com/guides/zhijian/) |
+
+The guides cover free and paid features. Some apps and videos use Simplified Chinese.
+
+For a QingKuang bug, please include your Windows version, display scaling and steps to reproduce in [an issue](https://github.com/ScalarCore/QingKuang/issues). Leave private files out of public reports.
+
+[Custom Windows tools](https://nerionx.com/en/custom/) · [软件定制](https://nerionx.com/custom/) · [NerionX 官网](https://nerionx.com/)
