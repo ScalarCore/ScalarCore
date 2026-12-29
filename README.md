@@ -14,7 +14,9 @@ Press `Ctrl + Shift + A` and select a region. Press **T** to pin it beside your 
 
 <a href="https://nerionx.com/en/guides/qingkuang/"><img src="https://raw.githubusercontent.com/ScalarCore/QingKuang/main/docs/demo-en.webp" width="620" alt="Watch QingKuang capture a screen region in Windows"></a>
 
-[One-minute video](https://youtu.be/VihlXxjdUpk) · [B 站实录](https://www.bilibili.com/video/BV1SP2gzVEsX/) · [Watch the 64-second demo](https://nerionx.com/en/guides/qingkuang/) · [中文操作演示](https://nerionx.com/guides/qingkuang/) · [Downloads and checksums](https://github.com/ScalarCore/QingKuang/releases/latest)
+[21-second pinning demo](https://www.youtube.com/shorts/Zd1_9yHDEbs) · [One-minute walkthrough](https://youtu.be/VihlXxjdUpk) · [B 站实录](https://www.bilibili.com/video/BV1SP2gzVEsX/) · [Windows downloads and checksums](https://github.com/ScalarCore/QingKuang/releases/latest)
+
+**Does a blank spreadsheet cell survive OCR?** [Try it in your browser](https://nerionx.com/en/guides/qingkuang/#ocr-check) or [inspect the eight sample tables on GitHub](https://github.com/ScalarCore/QingKuang/tree/main/docs/ocr-check). One missing tab can put a date in the wrong column. [中文对照](https://nerionx.com/guides/qingkuang/#ocr-check)
 
 On X · [框住报错，按 T 贴在编辑器上方](https://x.com/tarkelix/status/2137960352453472331) · [Watch the Windows demo with English captions](https://x.com/tarkelix/status/2137967442794267102)
 
@@ -34,10 +36,17 @@ QingKuang is free and open source. QingFerry is free. The other Windows tools ha
 
 轻框截图按 MIT 开源，轻传舟免费。其他工具各有免费基础功能，可按需升级。所有工具都能单独下载。
 
-### Games on itch.io · 休息一下
+### Browser games · 免费小游戏
 
-[Play in your browser](https://nerionx.com/en/games/) · [网页版小游戏](https://nerionx.com/games/)  
-Puffin Sweep 海鹦扫雷 · Cranefold Bay 纸鹤湾 · Zestcoil 橘子小蛇 · Plumline Sudoku 梅枝数独 · Foxridge Five 狐岭五子棋
+[Play all games](https://nerionx.com/en/games/) · [官网游戏专区](https://nerionx.com/games/)
+
+| Pick a game | Try another |
+| --- | --- |
+| [Tidefindle · 潮滩寻宝](https://nerionx.com/games/tidefindle/) | [Puffin Sweep · 海鹦扫雷](https://scalarcore.itch.io/puffin-sweep) |
+| [Glowquilt · 星灯织梦](https://scalarcore.itch.io/glowquilt) | [Cranefold Bay · 纸鹤湾](https://scalarcore.itch.io/cranefold-bay) |
+| [Pearl Purl · 泡泡海湾](https://scalarcore.itch.io/pearl-purl) | [Zestcoil · 橘子小蛇](https://scalarcore.itch.io/zestcoil) |
+| [Cedar Spin · 木旋工坊](https://scalarcore.itch.io/cedar-spin) | [Plumline Sudoku · 梅枝数独](https://scalarcore.itch.io/plumline-sudoku) |
+| [Nook Parcel · 小屋来信](https://scalarcore.itch.io/nook-parcel) | [Foxridge Five · 狐岭五子棋](https://scalarcore.itch.io/foxridge-five) |
 
 For a QingKuang bug, please include your Windows version, display scaling and steps to reproduce in [an issue](https://github.com/ScalarCore/QingKuang/issues). Leave private files out of public reports.
 
