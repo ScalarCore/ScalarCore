@@ -16,6 +16,8 @@ Press `Ctrl + Shift + A` and select a region. Press **T** to pin it beside your 
 
 [One-minute video](https://youtu.be/VihlXxjdUpk) · [B 站实录](https://www.bilibili.com/video/BV1SP2gzVEsX/) · [Watch the 64-second demo](https://nerionx.com/en/guides/qingkuang/) · [中文操作演示](https://nerionx.com/guides/qingkuang/) · [Downloads and checksums](https://github.com/ScalarCore/QingKuang/releases/latest)
 
+On X · [框住报错，按 T 贴在编辑器上方](https://x.com/tarkelix/status/2137960352453472331) · [Watch the Windows demo with English captions](https://x.com/tarkelix/status/2137967442794267102)
+
 ### More Windows tools · 其他工具实录
 
 | What do you need to do? | English guide | 中文演示 |
