@@ -4,6 +4,8 @@ I build Windows tools at [NerionX](https://nerionx.com/en/). Most start with a s
 
 我是小简，做一些自己也会用的 Windows 小工具。下面的演示都来自实际操作，点中文名可以直接看中文步骤。
 
+[**Windows tools**](https://nerionx.com/en/?tool=qingkuang#products) · [**软件工具墙**](https://nerionx.com/?tool=qingkuang#products) · [Free browser games](https://nerionx.com/en/games/) · [小游戏专区](https://nerionx.com/games/)
+
 ### One screenshot, four shortcuts
 
 [**QingKuang · 轻框截图**](https://github.com/ScalarCore/QingKuang) is my free, MIT-licensed screen capture tool for Windows x64, written in Rust.
@@ -12,7 +14,7 @@ Press `Ctrl + Shift + A` and select a region. Press **T** to pin it beside your 
 
 <a href="https://nerionx.com/en/guides/qingkuang/"><img src="https://raw.githubusercontent.com/ScalarCore/QingKuang/main/docs/demo-en.webp" width="620" alt="Watch QingKuang capture a screen region in Windows"></a>
 
-[Watch the 64-second demo](https://nerionx.com/en/guides/qingkuang/) · [中文操作演示](https://nerionx.com/guides/qingkuang/) · [Downloads and checksums](https://github.com/ScalarCore/QingKuang/releases/latest)
+[One-minute video](https://youtu.be/VihlXxjdUpk) · [B 站实录](https://www.bilibili.com/video/BV1SP2gzVEsX/) · [Watch the 64-second demo](https://nerionx.com/en/guides/qingkuang/) · [中文操作演示](https://nerionx.com/guides/qingkuang/) · [Downloads and checksums](https://github.com/ScalarCore/QingKuang/releases/latest)
 
 ### More Windows tools · 其他工具实录
 
@@ -26,7 +28,14 @@ Press `Ctrl + Shift + A` and select a region. Press **T** to pin it beside your 
 | Review cache files after uninstalling an app | [QingUninstall](https://nerionx.com/en/guides/qingxie/) | [轻卸](https://nerionx.com/guides/qingxie/) |
 | Merge PDFs or export text to Word | [Zhijian PDF](https://nerionx.com/en/guides/zhijian/) | [纸简 PDF](https://nerionx.com/guides/zhijian/) |
 
-The guides cover free and paid features. Some apps and videos use Simplified Chinese.
+QingKuang is free and open source. QingFerry is free. The other Windows tools have a free base edition and optional paid features. Some apps and videos use Simplified Chinese.
+
+轻框截图按 MIT 开源，轻传舟免费。其他工具各有免费基础功能，可按需升级。所有工具都能单独下载。
+
+### Games on itch.io · 休息一下
+
+[Play in your browser](https://nerionx.com/en/games/) · [网页版小游戏](https://nerionx.com/games/)  
+Puffin Sweep 海鹦扫雷 · Cranefold Bay 纸鹤湾 · Zestcoil 橘子小蛇 · Plumline Sudoku 梅枝数独 · Foxridge Five 狐岭五子棋
 
 For a QingKuang bug, please include your Windows version, display scaling and steps to reproduce in [an issue](https://github.com/ScalarCore/QingKuang/issues). Leave private files out of public reports.
 
