@@ -1,53 +1,24 @@
-# Hi, I’m Xiaojian · 小简的软件铺
+<p align="center">
+  <img src="./assets/core.svg" width="100%" alt="ScalarCore">
+</p>
 
-I build Windows tools at [NerionX](https://nerionx.com/en/). Most start with a small annoyance, like switching windows five times to check one number.
+<p align="center">
+  <a href="https://github.com/ScalarCore/ScalarCore/blob/main/windows.md"><strong>我的 Windows 必装清单</strong></a>　·　<a href="https://nerionx.com/#products">NerionX 工具</a>　·　<a href="https://nerionx.com/games/">小游戏</a>　·　<a href="https://github.com/ScalarCore?tab=repositories&amp;type=source">源码 ↗</a>
+</p>
 
-我是小简，做一些自己也会用的 Windows 小工具。下面的演示都来自实际操作，点中文名可以直接看中文步骤。
+## [QingKuang · 轻框截图](https://github.com/ScalarCore/QingKuang)
 
-[**Windows tools**](https://nerionx.com/en/?tool=qingkuang#products) · [**软件工具墙**](https://nerionx.com/?tool=qingkuang#products) · [Free browser games](https://nerionx.com/en/games/) · [小游戏专区](https://nerionx.com/games/)
+QingKuang is my open-source screen capture tool for Windows. It runs OCR locally and is written in Rust.
 
-### One screenshot, four shortcuts
+按 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd> 框住报错，按 <kbd>T</kbd> 把它贴在编辑器旁。关掉弹窗，报错还在。
 
-[**QingKuang · 轻框截图**](https://github.com/ScalarCore/QingKuang) is my free, MIT-licensed screen capture tool for Windows x64, written in Rust.
+<a href="https://qingkuang.nerionx.com/#speed"><img src="./assets/keys.svg" width="100%" alt="框选后按 T 贴图、O 本地识字、L 滚动截图、V 录屏。点击观看操作实录。"></a>
 
-Press `Ctrl + Shift + A` and select a region. Press **T** to pin it beside your notes, **O** to read text locally, **L** to capture a scrolling page, or **V** to record the area. Enhanced OCR needs a separate model. Translation sends text to the provider you choose.
+**[Download for Windows ↗](https://github.com/ScalarCore/QingKuang/releases/latest)**　·　[操作实录](https://qingkuang.nerionx.com/#speed)　·　[English guide](https://nerionx.com/en/guides/qingkuang/)
 
-<a href="https://nerionx.com/en/guides/qingkuang/"><img src="https://raw.githubusercontent.com/ScalarCore/QingKuang/main/docs/demo-en.webp" width="620" alt="Watch QingKuang capture a screen region in Windows"></a>
+<details>
+<summary><strong>OCR 实测 · 截图里的空单元格，粘到 Excel 后还在吗？</strong></summary>
 
-[21-second pinning demo](https://www.youtube.com/shorts/Zd1_9yHDEbs) · [One-minute walkthrough](https://youtu.be/VihlXxjdUpk) · [B 站实录](https://www.bilibili.com/video/BV1SP2gzVEsX/) · [Windows downloads and checksums](https://github.com/ScalarCore/QingKuang/releases/latest)
+少一个制表符，右边一整排数据就会错位。[拿 8 张样表自己测](https://github.com/ScalarCore/QingKuang/tree/main/docs/ocr-check)或[逐格对照识别结果](https://nerionx.com/guides/qingkuang/#ocr-check)。
 
-**Does a blank spreadsheet cell survive OCR?** [Try it in your browser](https://nerionx.com/en/guides/qingkuang/#ocr-check) or [inspect the eight sample tables on GitHub](https://github.com/ScalarCore/QingKuang/tree/main/docs/ocr-check). One missing tab can put a date in the wrong column. [中文对照](https://nerionx.com/guides/qingkuang/#ocr-check)
-
-On X · [框住报错，按 T 贴在编辑器上方](https://x.com/tarkelix/status/2137960352453472331) · [Watch the Windows demo with English captions](https://x.com/tarkelix/status/2137967442794267102)
-
-### More Windows tools · 其他工具实录
-
-| What do you need to do? | English guide | 中文演示 |
-| --- | --- | --- |
-| Transfer a folder between PCs on a trusted LAN | [QingFerry](https://nerionx.com/en/guides/qingchuanzhou/) | [轻传舟](https://nerionx.com/guides/qingchuanzhou/) |
-| Pause screen tint while editing photos | [QingPing](https://nerionx.com/en/guides/qingping/) | [轻屏护眼](https://nerionx.com/guides/qingping/) |
-| Find Windows apps by Pinyin in the Start menu | [QingShi Start Menu](https://nerionx.com/en/guides/qingshi/) | [轻始开始菜单](https://nerionx.com/guides/qingshi/) |
-| Find a file or calculate a sum with Alt+Q | [QingKey](https://nerionx.com/en/guides/qingqijian/) | [轻启键](https://nerionx.com/guides/qingqijian/) |
-| Preview Markdown and export a Word document | [QingDraft](https://nerionx.com/en/guides/qingxiejian/) | [轻写笺](https://nerionx.com/guides/qingxiejian/) |
-| Review cache files after uninstalling an app | [QingUninstall](https://nerionx.com/en/guides/qingxie/) | [轻卸](https://nerionx.com/guides/qingxie/) |
-| Merge PDFs or export text to Word | [Zhijian PDF](https://nerionx.com/en/guides/zhijian/) | [纸简 PDF](https://nerionx.com/guides/zhijian/) |
-
-QingKuang is free and open source. QingFerry is free. The other Windows tools have a free base edition and optional paid features. Some apps and videos use Simplified Chinese.
-
-轻框截图按 MIT 开源，轻传舟免费。其他工具各有免费基础功能，可按需升级。所有工具都能单独下载。
-
-### Browser games · 免费小游戏
-
-[Play all games](https://nerionx.com/en/games/) · [官网游戏专区](https://nerionx.com/games/)
-
-| Pick a game | Try another |
-| --- | --- |
-| [Tidefindle · 潮滩寻宝](https://nerionx.com/games/tidefindle/) | [Puffin Sweep · 海鹦扫雷](https://scalarcore.itch.io/puffin-sweep) |
-| [Glowquilt · 星灯织梦](https://scalarcore.itch.io/glowquilt) | [Cranefold Bay · 纸鹤湾](https://scalarcore.itch.io/cranefold-bay) |
-| [Pearl Purl · 泡泡海湾](https://scalarcore.itch.io/pearl-purl) | [Zestcoil · 橘子小蛇](https://scalarcore.itch.io/zestcoil) |
-| [Cedar Spin · 木旋工坊](https://scalarcore.itch.io/cedar-spin) | [Plumline Sudoku · 梅枝数独](https://scalarcore.itch.io/plumline-sudoku) |
-| [Nook Parcel · 小屋来信](https://scalarcore.itch.io/nook-parcel) | [Foxridge Five · 狐岭五子棋](https://scalarcore.itch.io/foxridge-five) |
-
-For a QingKuang bug, please include your Windows version, display scaling and steps to reproduce in [an issue](https://github.com/ScalarCore/QingKuang/issues). Leave private files out of public reports.
-
-[Custom Windows tools](https://nerionx.com/en/custom/) · [软件定制](https://nerionx.com/custom/) · [NerionX 官网](https://nerionx.com/)
+</details>

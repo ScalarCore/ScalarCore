@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="155" viewBox="0 0 1280 155" role="img" aria-labelledby="title">
+<title id="title">T Pin · O OCR · L Scroll · V Record</title>
+<defs>
+<linearGradient id="ink" x2="1" y2=".45"><stop stop-color="#0b162b"/><stop offset=".55" stop-color="#080d20"/><stop offset="1" stop-color="#14112f"/></linearGradient>
+<linearGradient id="edge" x2="1" y2=".85"><stop stop-color="#c9f5ff"/><stop offset=".46" stop-color="#6fb8ff"/><stop offset="1" stop-color="#c1a5ff"/></linearGradient>
+<linearGradient id="depth" x2="1" y2=".1"><stop stop-color="#406fee"/><stop offset=".12" stop-color="#72b3ff"/><stop offset=".21" stop-color="#3050b6"/><stop offset=".79" stop-color="#492cb8"/><stop offset=".92" stop-color="#906dff"/><stop offset="1" stop-color="#59229f"/></linearGradient>
+<linearGradient id="face" x2=".65" y2="1"><stop stop-color="#419dff"/><stop offset=".35" stop-color="#315fda"/><stop offset=".75" stop-color="#3c42bb"/><stop offset="1" stop-color="#6946d8"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#5562f9" stop-opacity=".64"/><stop offset="1" stop-color="#3849df" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8eafff" opacity=".14"/></pattern>
+<clipPath id="mask"><rect width="1280" height="155" rx="20"/></clipPath>
+<g id="key">
+<ellipse cx="45" cy="80" rx="118" ry="94" fill="url(#halo)"/>
+<rect x="0" y="36" width="90" height="94" rx="19" fill="#060a1e"/>
+<rect x="0" y="29" width="90" height="94" rx="19" fill="url(#depth)" stroke="#919aff" stroke-width="1.5"/>
+<rect x="1" y="27" width="88" height="84" rx="18" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+<path d="M15 32H73" stroke="#d7f1ff" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+<path d="M20 107H69" stroke="#dbaaff" stroke-opacity=".48" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+</defs>
+<g clip-path="url(#mask)">
+<rect width="1280" height="155" fill="url(#ink)"/>
+<rect width="1280" height="155" fill="url(#dots)"/>
+<path d="M320 44V111M640 44V111M960 44V111" stroke="#465689" stroke-width="2" opacity=".78"/>
+<g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" fill="#f8fbff">
+<g transform="translate(68 0)">
+<use xlink:href="#key"/>
+<text x="45" y="90" font-size="60" text-anchor="middle">T</text>
+<text x="114" y="94" font-size="48" letter-spacing="-1.5">Pin</text>
+</g>
+<g transform="translate(376 0)">
+<use xlink:href="#key"/>
+<text x="45" y="90" font-size="60" text-anchor="middle">O</text>
+<text x="114" y="94" font-size="48" letter-spacing="-1.5">OCR</text>
+</g>
+<g transform="translate(684 0)">
+<use xlink:href="#key"/>
+<text x="45" y="90" font-size="60" text-anchor="middle">L</text>
+<text x="114" y="94" font-size="48" letter-spacing="-1.5">Scroll</text>
+</g>
+<g transform="translate(989 0)">
+<use xlink:href="#key"/>
+<text x="45" y="90" font-size="60" text-anchor="middle">V</text>
+<text x="114" y="94" font-size="48" letter-spacing="-1.5">Record</text>
+</g>
+</g>
+</g>
+</svg>
